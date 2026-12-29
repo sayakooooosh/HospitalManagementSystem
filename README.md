@@ -48,8 +48,6 @@ Example: enter `6`, patient ID `1` and amount `1500` to increase the initial bal
 
 ## UML class diagram
 
-![Hospital UML class diagram](docs/UML-class-diagram.png)
-
 - **Inheritance:** Patient and Doctor extend Person.
 - **Interface realization:** Patient implements Billable.
 - **Association:** Appointment references an existing Patient and Doctor.
